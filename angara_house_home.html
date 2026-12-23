@@ -1,0 +1,341 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angara House — Where Live Embers Meet Royal Desi Flavors</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#263036',
+        'on-surface': '#FFFFFF',
+        'on-surface-muted': '#DCE4E8',
+        'surface-container': '#5D7382',
+        'on-surface-container': '#FFFFFF',
+        'surface-container-low': '#1E262B',
+        'surface-container-high': '#4A5C68',
+        'primary': '#EE7D2D',
+        'on-primary': '#263036',
+        'primary-hover': '#F38F48',
+        'secondary': '#F3B749',
+        'on-secondary': '#263036',
+        'badge': '#A6261C',
+        'on-badge': '#FFFFFF',
+        'outline': '#7A909E',
+        'outline-subtle': '#3B4A53',
+        'success': '#2E7D4F',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Playfair Display"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-outline-subtle">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded">
+        <span class="material-symbols-outlined text-secondary" style="font-size: 28px;" aria-hidden="true">local_fire_department</span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface tracking-tight">Angara House</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" aria-current="page" class="font-label text-label-lg text-secondary border-b-2 border-secondary pb-1">
+          <span data-design-text-token="label-lg">Home</span>
+        </a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-on-surface hover:text-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Menu</span>
+        </a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-on-surface hover:text-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Contact</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+          <span data-design-text-token="label-lg">Reserve a Table</span>
+        </a>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline text-on-surface bg-surface-container-low transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+          <span class="material-symbols-outlined text-on-surface" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-nav-drawer" hidden class="md:hidden border-t border-outline-subtle bg-surface-container-low px-gutter-md py-gutter-md">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+        <a href="../home/Home.html" aria-current="page" class="px-gutter-md py-2.5 rounded bg-surface-container text-secondary font-label text-label-lg">Home</a>
+        <a href="../menu/Menu.html" class="px-gutter-md py-2.5 rounded text-on-surface hover:bg-surface-container font-label text-label-lg">Menu</a>
+        <a href="../contact/Contact.html" class="px-gutter-md py-2.5 rounded text-on-surface hover:bg-surface-container font-label text-label-lg">Contact</a>
+        <a href="../contact/Contact.html" class="mt-2 inline-flex items-center justify-center px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg">Reserve a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Full-Width Hero -->
+    <section class="relative w-full min-h-[540px] md:min-h-[620px] flex items-center overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhclo23HrWPF3v18UVfrMru_rdBtMwX1bTmOoVqyk5ZgwvmwXRzDVyZUD88HaB4EqyAvuAAgkqMCzpXZu-utP3no2m4PkFDDw5zFCRnwQ2obLNIuXJBqjpnsrSJiZNhSPx27SVKR2JJE5GLjfmagiueStt3R61rdUAOuOMHSn_7KdmP_KYdDoMtUv4-CB8AXG4E0T1SHkW8syVL1tKlm1kOWGe3Te02wqrJM4bVm3B6kePuqRAAaUdVoo41Q" alt="Sizzling seekh kebabs and chicken tikka grilling over live charcoal embers at Angara House" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/40"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md md:px-gutter-xl py-section">
+        <div class="max-w-2xl flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-badge text-on-badge font-label text-label-sm">
+              <span class="material-symbols-outlined text-on-badge" style="font-size: 14px;" aria-hidden="true">local_fire_department</span>
+              <span data-design-text-token="label-sm">Defence Road, Sialkot</span>
+            </span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Where Live Embers Meet Royal Desi Flavors</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface max-w-prose text-pretty">Experience authentic charcoal-grilled BBQ, hand-hammered karahis, and fragrant dum biryani crafted fresh over glowing acacia embers every evening in Sialkot.</p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+            <a href="../menu/Menu.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-secondary text-secondary bg-surface/90 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Explore Menu</span>
+            </a>
+
+            <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Book a Table</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Dishes -->
+    <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Signature Dishes</h2>
+          <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">Crafted from heritage recipes, slow-simmered and char-grilled to order.</p>
+        </div>
+        <a href="../menu/Menu.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-secondary hover:underline self-start md:self-auto">
+          <span data-design-text-token="label-lg">View Full Menu</span>
+          <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Mutton Karahi -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full rounded-md bg-surface-container text-on-surface-container border border-outline-subtle overflow-hidden">
+          <div class="relative aspect-[4/3] w-full bg-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRGR3AvRHLk_awxSdzmqpcHLGX7wOzMIqp-3YjMyd-Cp6Bohrgv9EqWZktkkN0UkPZODDuRsIV-FB6jHL7rTr6CT1cbABuKjHiW75-fL7tfCh0N8KNV1F2Lz-IEAmPjqODgAFuydxhDUOd0xIWpE-DA4jYQ5_UBvg5cbJ-QWTdLtuhRs6A6Riu32uKjE6GtweNBE2OKlLT9NeRAOg5HGiK8BY1ED-BtJ8-MvsZ0vmtsgrLhWo3OAs1b5VOTA" alt="Mutton Karahi garnished with ginger and green chilies" class="w-full h-full object-cover">
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-badge text-on-badge font-label text-label-sm">
+              <span data-design-text-token="label-sm">Chef&#39;s Signature</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Mutton Karahi</h3>
+              <span data-design-text-token="label-md" class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-sm bg-surface text-secondary font-label text-label-md tabular-nums">From Rs. 2,200</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-container text-pretty">
+              Tender bone-in mutton wok-seared with vine-ripened tomatoes, crushed black pepper, and fresh julienned ginger.
+            </p>
+          </div>
+        </article>
+
+        <!-- Chicken Malai Boti -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full rounded-md bg-surface-container text-on-surface-container border border-outline-subtle overflow-hidden">
+          <div class="relative aspect-[4/3] w-full bg-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCg0wwmLtQOy1PualL6LKwSRQfUmfK8DyBBFa46nuxouyiDvH2T0xI4G7hT-f203YTNocJ3-Z9M1eVuT7N7zOHx-C4k5fxE5hdYq_d88qq_tRTTWe5_8BEpKxCcwcNClZX4gX-eBJ3GUeDUBfnkXMRzsAgMWlOgKvxNR7biRiZOij7wuFDQcXhKtD3gFNRUc_Q_ONqEh6y13oJP6psXJ_TDRbEW1195bhQbGVgPaRPvZLwBpLyniOmJ3tkc6TG6XFziLA" alt="Char-grilled Chicken Malai Boti with mint chutney" class="w-full h-full object-cover">
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-badge text-on-badge font-label text-label-sm">
+              <span data-design-text-token="label-sm">Charcoal Grill</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Chicken Malai Boti</h3>
+              <span data-design-text-token="label-md" class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-sm bg-surface text-secondary font-label text-label-md tabular-nums">Rs. 870</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-container text-pretty">
+              Boneless chicken marinated in rich dairy cream, green cardamom, and white pepper, blistered over live charcoal.
+            </p>
+          </div>
+        </article>
+
+        <!-- Mutton Biryani -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col h-full rounded-md bg-surface-container text-on-surface-container border border-outline-subtle overflow-hidden">
+          <div class="relative aspect-[4/3] w-full bg-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTjTWYE1OF0oP8XcSmyuDJvBs68aofLpiWWqwiGPXp63dKWngKOZS8Lg8QnicJrGEWC2zP-sfkgfTEUKhbieVtHyMNS9ogRZpC_Afs0K6ZgE-fZ_OB3Ju33CTCa13-Zm168oPSMKt8X9br-f-419TWVq5caHcVaakSfUmrqgr-nqy9GIH3LVn87XJjLUGLe1QwSB_6Inq8M59rGy5VbdaNDqq_9d8MsvO_MV2ykVyArw6p0gUShrMVtXyI4M8I" alt="Aromatic saffron Mutton Biryani in copper pot" class="w-full h-full object-cover">
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-badge text-on-badge font-label text-label-sm">
+              <span data-design-text-token="label-sm">Royal Dum</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Mutton Biryani</h3>
+              <span data-design-text-token="label-md" class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-sm bg-surface text-secondary font-label text-label-md tabular-nums">Rs. 750</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-container text-pretty">
+              Long-grain basmati rice layered with spiced mutton, caramelized onions, and saffron, sealed on slow dum.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="border-t border-outline-subtle bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+          <div class="rounded-md overflow-hidden border border-outline-subtle aspect-[4/3] bg-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMSLEDDA-yckOQ3MSrOFJk0WF4Og3APhm0OgPLXNWuij4VSdlh_CPjkOM1MPhOX7poto-ckicQLOl9Rg3wvFdrow9vBD-o_S0E6E85UoO2iY4I7UbSNgEG9w50w0NM_v_R95YWtN3ihSrdMXHulmM2efO-uJgrDtiniW8cmq97_xFP1mZ4jbhyJB2eIn-UqxCl_u0HMfdio7ayVqFJmk68xJnRy84mhdTo6NZHJAPsjh3V_MhA-yie85q6-g" alt="Traditional clay tandoor oven and glowing charcoal pit at Angara House" class="w-full h-full object-cover">
+          </div>
+
+          <div class="flex flex-col gap-gutter-lg">
+            <span class="font-label text-label-md text-secondary uppercase tracking-widest">Our Story</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Born from Clay Tandoor &amp; Glowing Charcoal</h2>
+            <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">
+              At Angara House, every dish begins with the crackle of seasoned acacia charcoal and the radiant heat of our hand-built clay tandoor. We grind whole spices daily, marinate cuts overnight, and sear skewers inches above live embers so every bite carries unmistakable smoke and warmth.
+            </p>
+            <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">
+              Whether you gather with family around a sizzling iron karahi or stop in for fresh garlic naan straight off the tandoor wall, our kitchen on Defence Road brings Sialkot together over honest, royal Desi hospitality.
+            </p>
+            <div class="pt-2">
+              <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span data-design-text-token="label-lg">Reserve a Table</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="border-t border-outline-subtle bg-surface-container-low">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-secondary" style="font-size: 24px;" aria-hidden="true">local_fire_department</span>
+            <span class="font-headline text-title-lg text-on-surface">Angara House</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-muted max-w-xs text-pretty">
+            Authentic Desi cuisine and live charcoal BBQ in the heart of Sialkot.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-on-surface">Visit &amp; Hours</h3>
+          <p class="font-body text-body-md text-on-surface-muted">Defence Road, Sialkot, Pakistan</p>
+          <p class="font-body text-body-md text-on-surface-muted tabular-nums">Phone: 0324 8083040</p>
+          <p class="font-body text-body-md text-on-surface-muted">Email: firha659@gmail.com</p>
+          <p class="font-body text-body-md text-secondary">Monday to Sunday, 12:00 PM to 12:00 AM</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-on-surface">Quick Links</h3>
+          <ul class="flex flex-col gap-2">
+            <li><a href="../home/Home.html" class="font-body text-body-md text-on-surface-muted hover:text-secondary transition-colors">Home</a></li>
+            <li><a href="../menu/Menu.html" class="font-body text-body-md text-on-surface-muted hover:text-secondary transition-colors">Our Menu</a></li>
+            <li><a href="../contact/Contact.html" class="font-body text-body-md text-on-surface-muted hover:text-secondary transition-colors">Visit &amp; Reserve</a></li>
+            <li><a href="https://wa.me/923248083040" class="font-body text-body-md text-secondary hover:underline transition-colors">WhatsApp Reservations</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-outline-subtle flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md text-on-surface-muted">© 2026 Angara House, Sialkot. All rights reserved.</p>
+        <p class="font-body text-body-md text-on-surface-muted">Live Embers • Royal Desi Flavors</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', String(!isOpen));
+          drawer.hidden = isOpen;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
